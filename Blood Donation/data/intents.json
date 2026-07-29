@@ -1,0 +1,276 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey there",
+        "Good day",
+        "Is anyone there?",
+        "Greetings",
+        "Hi chatbot",
+        "Hello blood donation bot"
+      ],
+      "responses": [
+        "Hello! Welcome to the Blood Donation Information Center. How can I help you today?",
+        "Hi there! I am your AI Blood Donation assistant. Ask me anything about donating blood or eligibility!",
+        "Greetings! How may I assist you with blood donation information today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Have a nice day",
+        "I am leaving",
+        "Catch you later",
+        "Quit",
+        "End chat"
+      ],
+      "responses": [
+        "Goodbye! Thank you for considering saving lives through blood donation.",
+        "Have a wonderful day! Remember, one donation can save up to three lives.",
+        "See you soon! Feel free to come back if you have more questions."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Awesome, thanks!",
+        "Thank you so much",
+        "I appreciate your help",
+        "Thanks for the info"
+      ],
+      "responses": [
+        "You're very welcome! Let me know if you need anything else.",
+        "Glad I could help! Every donation makes a huge difference.",
+        "My pleasure! Stay healthy and keep saving lives."
+      ]
+    },
+    {
+      "tag": "eligibility_general",
+      "patterns": [
+        "Can I donate blood?",
+        "Am I eligible to donate blood?",
+        "What are the general requirements for blood donation?",
+        "Who can donate blood?",
+        "Am I allowed to give blood?",
+        "Blood donation requirements"
+      ],
+      "responses": [
+        "In general, to donate blood you must be in good health, weigh at least 50 kg (110 lbs), be at least 17 years old (or 16 with parental consent in some regions), and feel well on the day of donation.",
+        "Eligibility depends on your age, weight, overall health, and medical history. You should be feeling healthy, be at least 17 years old, and weigh over 50 kg."
+      ]
+    },
+    {
+      "tag": "age_weight_rules",
+      "patterns": [
+        "What is the age limit for donating blood?",
+        "How old do I need to be to donate?",
+        "Minimum weight for blood donation",
+        "Is there a maximum age limit?",
+        "Can a 16 year old donate blood?",
+        "Can elderly people donate blood?"
+      ],
+      "responses": [
+        "Age & Weight Rules: You must be at least 17 years old (or 16 with parental consent) and weigh at least 50 kg (110 lbs). Upper age limits vary by region, but healthy individuals over 65 can often donate with doctor approval."
+      ]
+    },
+    {
+      "tag": "donation_frequency",
+      "patterns": [
+        "How often can I donate blood?",
+        "How long between blood donations?",
+        "Can I donate blood every month?",
+        "What is the waiting period between donations?",
+        "Frequency of whole blood donation",
+        "How many times a year can I give blood?"
+      ],
+      "responses": [
+        "Whole blood donation frequency: Men can donate every 12 weeks (3 months) and women every 16 weeks (4 months). Platelet donation can occur as frequently as every 7 days (up to 24 times a year)."
+      ]
+    },
+    {
+      "tag": "donation_process",
+      "patterns": [
+        "What happens during blood donation?",
+        "How long does blood donation take?",
+        "Describe the blood donation process",
+        "Is blood donation painful?",
+        "Steps involved in donating blood"
+      ],
+      "responses": [
+        "The entire process takes about 45-60 minutes! It includes: 1) Registration, 2) Health screening and mini-physical, 3) The donation itself (approx. 8-10 mins), and 4) Refreshment & recovery (15 mins)."
+      ]
+    },
+    {
+      "tag": "blood_types_compatibility",
+      "patterns": [
+        "What are the blood types?",
+        "Which blood type is universal donor?",
+        "Who can receive O negative blood?",
+        "Blood compatibility chart",
+        "Can AB positive receive blood from anyone?",
+        "Universal recipient blood type"
+      ],
+      "responses": [
+        "Blood Types & Compatibility:\n- O negative (O-): Universal red cell donor.\n- AB positive (AB+): Universal red cell recipient.\n- AB negative (AB-): Universal plasma donor.\nMain blood groups are A, B, AB, and O, each either Rh positive (+) or Rh negative (-)."
+      ]
+    },
+    {
+      "tag": "benefits_of_donating",
+      "patterns": [
+        "What are the benefits of donating blood?",
+        "Why should I donate blood?",
+        "Is donating blood good for health?",
+        "Health benefits of giving blood",
+        "Does blood donation help the donor?"
+      ],
+      "responses": [
+        "Benefits of blood donation:\n1. Saves up to 3 lives per donation.\n2. Provides a free basic health mini-checkup (pulse, blood pressure, hemoglobin).\n3. Helps maintain healthy iron levels and promotes new red blood cell production."
+      ]
+    },
+    {
+      "tag": "side_effects_care",
+      "patterns": [
+        "Are there side effects of donating blood?",
+        "Will I feel dizzy or weak after donating?",
+        "Is blood donation safe?",
+        "Can donating blood make me sick?",
+        "What if I feel faint after giving blood?"
+      ],
+      "responses": [
+        "Blood donation is very safe with sterile, single-use equipment. Minor side effects may include lightheadedness, mild bruising, or temporary tiredness. Resting for 15 minutes and drinking fluids usually resolves this quickly."
+      ]
+    },
+    {
+      "tag": "post_donation_care",
+      "patterns": [
+        "What should I do after donating blood?",
+        "Post donation instructions",
+        "Can I exercise after giving blood?",
+        "What should I eat after donating blood?",
+        "How to recover quickly after blood donation"
+      ],
+      "responses": [
+        "Post-Donation Care:\n- Drink plenty of extra fluids (water, juice) over the next 24-48 hours.\n- Keep the bandage on for a few hours.\n- Avoid heavy lifting or strenuous exercise for 24 hours.\n- Eat iron-rich foods and snacks."
+      ]
+    },
+    {
+      "tag": "where_to_donate",
+      "patterns": [
+        "Where can I donate blood near me?",
+        "Find a blood donation center",
+        "Blood drive locations",
+        "How to book a blood donation appointment",
+        "Where to give blood?"
+      ],
+      "responses": [
+        "You can donate at local hospital blood banks, community blood drives, or certified Red Cross / blood transfusion service centers. Check your local Red Cross or health ministry website to book an appointment!"
+      ]
+    },
+    {
+      "tag": "emergency_request",
+      "patterns": [
+        "I need blood urgently",
+        "Emergency blood requirement",
+        "How to request blood for a patient?",
+        "Urgent requirement of O negative blood",
+        "Where to get blood in emergency?"
+      ],
+      "responses": [
+        "For urgent blood requirements, please immediately contact your hospital's blood bank supervisor or dial your national health emergency hotline. You can also reach out to regional blood networks like Friends2Support or Red Cross Emergency Blood Line."
+      ]
+    },
+    {
+      "tag": "thalassemia_sickle_cell",
+      "patterns": [
+        "Why do Thalassemia patients need blood?",
+        "Blood donation for Thalassemia and Sickle Cell disease",
+        "Who needs regular blood transfusions?",
+        "Why is donor diversity important?"
+      ],
+      "responses": [
+        "Patients suffering from Thalassemia Major and Sickle Cell Disease require lifelong regular blood transfusions every 2-4 weeks to survive and lead normal lives. Diverse donor pools ensure closely matched blood types for these patients."
+      ]
+    },
+    {
+      "tag": "myths_vs_facts",
+      "patterns": [
+        "Does blood donation cause weight gain?",
+        "Is blood donation painful and dangerous?",
+        "Can I get infections or HIV from donating blood?",
+        "Myths about blood donation",
+        "Will I lose too much blood?"
+      ],
+      "responses": [
+        "Fact Check:\n- You CANNOT get infections (like HIV/Hepatitis) because all needles are 100% sterile and single-use.\n- Donating blood does NOT cause weight gain or permanent weakness.\n- You only donate about 1 pint (450ml), which your body replenishes fluid-wise within 24-48 hours."
+      ]
+    },
+    {
+      "tag": "preparation_before_donation",
+      "patterns": [
+        "How should I prepare before donating blood?",
+        "What to eat before blood donation?",
+        "Should I fast before giving blood?",
+        "Can I drink coffee before donating blood?",
+        "Pre-donation tips"
+      ],
+      "responses": [
+        "Before Donating:\n- Do NOT fast! Eat a healthy meal rich in iron.\n- Drink plenty of water (at least 500ml extra before your appointment).\n- Get a good night's sleep (7-8 hours).\n- Avoid alcohol 24 hours prior and avoid smoking 2 hours before donation."
+      ]
+    },
+    {
+      "tag": "medication_restrictions",
+      "patterns": [
+        "Can I donate blood if I am taking antibiotics?",
+        "Medications that prevent blood donation",
+        "Can I donate while taking blood pressure medicine?",
+        "Does taking aspirin defer donation?"
+      ],
+      "responses": [
+        "Medication Guidelines:\n- Antibiotics: Must complete full course and be symptom-free for 7 days.\n- Blood Pressure medication: OK if BP is stable.\n- Aspirin: OK for whole blood, but 48-hour deferral for platelet donation."
+      ]
+    },
+    {
+      "tag": "travel_deferral",
+      "patterns": [
+        "Can I donate blood after traveling abroad?",
+        "Travel history blood donation restrictions",
+        "Malaria country travel deferral",
+        "Does traveling affect donation eligibility?"
+      ],
+      "responses": [
+        "Travel Deferrals: If you have recently traveled to malaria-endemic regions or areas with active Zika/Dengue outbreaks, a temporary waiting period (ranging from 1 month to 1 year) may apply before you can donate."
+      ]
+    },
+    {
+      "tag": "donor_prediction_prompt",
+      "patterns": [
+        "Will I be eligible to donate again?",
+        "Predict my donation likelihood",
+        "Check if I am likely to donate in the next campaign",
+        "Predict donor return",
+        "Am I a high probability donor?",
+        "Run donation prediction model"
+      ],
+      "responses": [
+        "I can predict your likelihood of donating blood in the upcoming campaign using our Machine Learning model! Please check the 'Donor Return Predictor' tab or provide your Recency (months since last donation), Frequency (total donations), Monetary (c.c. blood), and Time (months since first donation)."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite catch that. Could you rephrase your question about blood donation, eligibility, or prediction?",
+        "I'm still learning! You can ask me about blood donation eligibility, process, blood types, frequency, or run a donor likelihood prediction."
+      ]
+    }
+  ]
+}

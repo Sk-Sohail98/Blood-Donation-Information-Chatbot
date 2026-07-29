@@ -1,0 +1,24 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 0.7666666666666667,
+        "Precision": 0.5714285714285714,
+        "Recall": 0.1111111111111111,
+        "F1-Score": 0.18604651162790697,
+        "ROC-AUC": 0.7877680311890838
+    },
+    "Random Forest": {
+        "Accuracy": 0.7866666666666666,
+        "Precision": 0.5769230769230769,
+        "Recall": 0.4166666666666667,
+        "F1-Score": 0.4838709677419355,
+        "ROC-AUC": 0.7792397660818714
+    },
+    "Keras / Neural Network (MLP)": {
+        "Accuracy": 0.7933333333333333,
+        "Precision": 0.5862068965517241,
+        "Recall": 0.4722222222222222,
+        "F1-Score": 0.5230769230769231,
+        "ROC-AUC": 0.7540204678362572
+    },
+    "best_model_name": "Keras / Neural Network (MLP)"
+}
